@@ -10,8 +10,8 @@ load_dotenv()
 # --- НАСТРОЙКИ ---
 NETBOX_URL = os.environ.get("NETBOX_URL", "").rstrip("/")
 NETBOX_TOKEN = keyring.get_password("Netbox", "netbox")
-CONFIG_FILE = "mc-i-1"
-DEVICE_NAME = "mc-i-1"
+CONFIG_FILE = "ag-i-z"
+DEVICE_NAME = "ag-i-z"
 
 nb = pynetbox.api(NETBOX_URL, token=NETBOX_TOKEN)
 bgp_api = nb.plugins.bgp
