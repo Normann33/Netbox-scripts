@@ -35,7 +35,7 @@ def normalize_interface_name(iface_name):
     if name.lower().startswith("port-channel"):
         return "Port-channel" + name[len("port-channel"):]
     elif name.lower().startswith("loopback"):
-        return "Loopback" + name[len("port-channel"):]
+        return "Loopback" + name[len("loopback"):]
     return name
 
 
