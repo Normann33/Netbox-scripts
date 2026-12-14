@@ -221,3 +221,5 @@ __marimo__/
 
 *.txt
 configs/
+*.tsv
+*.json
