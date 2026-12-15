@@ -224,3 +224,4 @@ configs/
 *.tsv
 *.json
 *.crt
+*.dump
